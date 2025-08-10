@@ -1,0 +1,265 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+.navbar {
+    height: 60px;
+    background-color:#131A22;;
+    color: white;
+    display: flex; /*nav multiple div vunnayi so side by side ravadaniki*/
+    align-items: center;
+    justify-content: space-evenly;
+}
+/* LOGO */
+.nav-logo {
+    height: 50px;
+    width: 113px;
+}
+.logo {
+    background-image: url(./photos/amazon_logo.png);
+    height: 50px;
+    background-size: cover;
+    width: 100%;
+}
+.border {
+    border: 2px solid transparent;
+}
+.border:hover {
+    border: 1.5px solid white;
+    border-radius: 5px;
+}
+
+/* ADDRESS */
+.add-up {
+    color: #CCCCCC;
+    font-size:0.85rem;
+    margin-left: 20px;
+}
+.add-down {
+    font-size:1rem;
+    margin-left:2px;
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+
+/* Search bar */
+.nav-search {
+    display: flex;
+    background-color: rgb(235, 235, 85);
+    justify-content: space-evenly;
+    width: 620px;
+    height: 40px;
+    border-radius: 5px;
+}
+
+.search-select{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: none;
+}
+.search-input{
+    width:100%;
+    /* width:100% thisukuntey inkka motham space occupy cheysundhi */
+    border: none;
+    font-size: 1rem;
+}
+
+.search-icon{
+    width: 45px;
+    display: flex; /*corner lo vuntadhi */
+    justify-content: center;/*top center*/
+    align-items: center;/*box center*/
+    border: none;
+    font-size: 1.2rem;
+    background-color: #ed8a09;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    color: #0f1111;
+}
+
+/* greetings */
+.add-greetingup {
+    color: #CCCCCC;
+    font-size:0.85rem;
+    
+}
+.add-greetingdown {
+    font-size:1rem;
+}
+
+/* ReturnandOrders */
+.adding-up{
+    color: #CCCCCC;
+    font-size: 0.85rem;
+}
+.adding-down{
+    font-size: 1rem;
+}
+
+.nav-search:hover{
+    border: 2px solid #ed8a09;
+}
+/* cart */
+.nav-cart i {
+    font-size: 30px;
+}
+.nav-cart{
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+/* panel */
+.panel{
+    display: flex;
+    height: 39px;
+    background-color: #222f3d;
+    align-items: center;
+    color: white;
+    font-size: 0.8rem;
+    justify-content: space-evenly;
+    font-weight: 700;
+}
+
+.panel-options p{
+    display: inline;
+    margin-left: 10px;
+}
+
+.panel-options{
+    width: 80%;
+}
+
+/* hero-section */
+.hero-section{
+    background-image: url(./photos/hero_image.jpg);
+    height: 350px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+/* hero-mssg */
+.hero-mssg{
+    background-color: white;
+    color: balck;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    width: 100%; /*motham page ravadaniki*/
+    margin-bottom: 25px;
+}
+.hero-mssg a{
+    color: #007185;
+}
+
+/* shop section */
+.shop-section{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+
+.box{
+    height: 380px;
+    /* border: 2px solid black; */
+    width: 23%; /*% panicheysudhi*/
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 20px 0px 15px;
+}
+
+.box-img{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+}
+
+.box-content{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.box-content p{
+    margin-top: 10px;
+    color: #007185;
+}
+/* footer */
+.footer{
+    margin-top: 15px;
+}
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height:300px;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ul a {
+    display: block;
+    margin-top: 10px;
+    color: #dddddd;
+}
+ul p{
+    font-weight: 700;
+    margin-top: 10px;
+    font-size: 1.5rem;
+}
+
+.foot-panel3{
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid white;
+    height: 68px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    background-image: url(./photos/amazon_logo.png);
+    height: 50px;
+    background-size: cover;
+    width: 100px;
+}
+
+.foot-panel4{
+    background-color: #131A22;;
+    color: white;
+    height: 76px;
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+.pages{
+    padding-top: 25px;
+}
+
+.copyright{
+    font-size: 0.8rem;
+}
+
+
